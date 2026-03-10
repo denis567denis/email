@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+output/
+*.xlsx
+!Кэф*.xlsx
+!Копия*.xlsx
+*.log
+.DS_Store
